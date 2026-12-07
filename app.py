@@ -8,6 +8,7 @@ Created on Mon Dec  7 01:12:17 2026
 
 import streamlit as st
 import pandas as pd
+import os
 
 from sklearn.feature_extraction.text import (
     CountVectorizer,
@@ -734,3 +735,17 @@ with tab4:
             use_container_width=True,
             hide_index=True
         )
+    st.subheader("Execution Logs")
+
+    if os.path.exists("project (10).log"):
+      with open("project (10).log", "r", encoding="utf-8") as file:
+        log_content = file.read()
+
+      st.text_area(
+        "Project Execution Logs",
+        log_content,
+        height=300
+    )
+    else:
+     st.info("No execution logs found.")
+ 
