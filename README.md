@@ -93,7 +93,7 @@ Final_projectDE/
 ├── app.py
 ├── Womens_Clothing_Project.py
 ├── cleaned_dataset.csv
-├── project.log
+├── project10.log
 ├── requirements.txt
 └── README.md
 ```
