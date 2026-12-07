@@ -1,0 +1,30 @@
+2026-12-07 16:13:06 - INFO - Project started successfully
+2026-12-07 16:13:06 - INFO - Dataset loaded successfully
+2026-12-07 16:13:07 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 16:13:07 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 16:13:07 - INFO - Data types validation completed
+2026-12-07 16:13:07 - INFO - Missing values handling completed
+2026-12-07 16:13:08 - INFO - Duplicate rows removal completed
+2026-12-07 16:13:08 - INFO - Data cleaning completed successfully
+2026-12-07 16:13:08 - INFO - Preprocessing started
+2026-12-07 16:13:08 - INFO - Missing categorical values handled
+2026-12-07 16:13:08 - INFO - One-Hot Encoding completed
+2026-12-07 16:13:08 - INFO - Age scaling completed
+2026-12-07 16:13:08 - INFO - Log transformation completed
+2026-12-07 16:13:08 - INFO - Review Length feature created
+2026-12-07 16:13:08 - INFO - Data preprocessing completed successfully
+2026-12-07 16:13:08 - INFO - NLP tools initialized successfully
+2026-12-07 16:13:08 - INFO - Text preprocessing function created successfully
+2026-12-07 16:13:08 - INFO - NLP Pipeline created successfully
+2026-12-07 16:13:12 - INFO - NLP preprocessing and TF-IDF completed successfully
+2026-12-07 16:13:12 - INFO - Positive and negative review word analysis completed
+2026-12-07 16:13:12 - INFO - Review categorization function created
+2026-12-07 16:13:19 - INFO - Positive and negative review categorization completed
+2026-12-07 16:13:19 - INFO - Positive and negative topic comparison completed
+2026-12-07 16:13:20 - INFO - NLP preprocessing completed successfully
+2026-12-07 16:13:20 - INFO - TF-IDF transformation completed successfully
+2026-12-07 16:13:20 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 16:13:20 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 16:13:20 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 16:13:20 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-07 16:13:24 - INFO - Data visualization completed successfully
